@@ -52,7 +52,7 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <a href="mailto:support@botsync.app?subject=BotSync%20App%20Enquiry" className={ctaStyles.quiet}>
+          <a href="mailto:support@bot-sync.com?subject=BotSync%20App%20Enquiry" className={ctaStyles.quiet}>
             Contact
           </a>
           <a href={appDownloadUrl} className={ctaStyles.quiet}>
@@ -98,7 +98,7 @@ export function Header() {
             </Link>
           ))}
           <div className="mt-3 grid gap-2">
-            <a href="mailto:support@botsync.app?subject=BotSync%20App%20Enquiry" className={ctaStyles.ghost}>
+            <a href="mailto:support@bot-sync.com?subject=BotSync%20App%20Enquiry" className={ctaStyles.ghost}>
               Contact
             </a>
             <a href={appDownloadUrl} className={ctaStyles.ghost}>

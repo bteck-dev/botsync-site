@@ -76,7 +76,7 @@ function UnderConstructionPage() {
                 </a>
               </div>
             </div>
-            <a href="mailto:support@botsync.app?subject=BotSync%20App%20Enquiry" className="mt-6 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground">
+            <a href="mailto:support@bot-sync.com?subject=BotSync%20App%20Enquiry" className="mt-6 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground">
               <Mail className="size-4" aria-hidden="true" /> Questions about the app? Contact us
             </a>
           </>
